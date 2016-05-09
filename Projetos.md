@@ -1,0 +1,48 @@
+### Objetivos  
+
+O projeto global terá como principal objetivo a criação de uma atividade de apoio ao Ensino de Programação para jovens.  
+Como tal, deverão ter em mente o vosso público alvo (idade, conhecimentos, atenção, nível de leitura e compreensão...), o que pretendem que seja passado aos vossos alunos e um modo de os avaliar.
+
+### Regras
+  
+De modo a praticar a colaboração em projetos de código, poderão trabalhar com colegas do Porto ou Almada.  
+  
+Todos os projetos deverão ter no ficheiro README.MD:  
+* A listagem completa de Hardware  
+* Pré-requisitos de software  
+* Autores com contactos (e-mail obrigatório)  
+* Atribuição a autores externos caso tenham sido usados como inspiração para os projetos
+
+De modo a agilizar a criação do projeto, será facultado um repositório de exemplo para ser clonado pelos formandos.
+
+### Instruções
+
+1. Inicialmente façam um [**fork**][forking] do [repositório][repositorio].
+1. Criem um [**clone**][ref-clone] do repositório no vosso RPi.
+1. Alterem os ficheiros e façam [**commit**][ref-commit] para guardar as vossas soluções localmente.
+1. Façam [**push**][ref-push] para sincronizar as alterações no GitHub.
+1. Criem um [**pull request**][pull-request] no repositório original para entregar o trabalho.
+  
+|# |Nome do Projeto  |Elementos  |Repositório  |  
+|---|---|---|---|---|  
+|1  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
+|2  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
+|3  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
+|4  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
+|5  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
+|6  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
+|7  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
+  
+<!-- Links -->
+[repositorio]: https://github.com/Coding4Kids/dinamizacaoensinoprogramacao
+[create-repo]: https://help.github.com/articles/create-a-repo
+[private-repos]: /guide/private_repos
+[add-to-team-action]: https://github.com/education/teachers_pet/#giving-others-access
+[teachers-pet]: https://github.com/education/teachers_pet
+[help-add-to-team]: https://help.github.com/articles/adding-organization-members-to-a-team
+[help-access-control]: https://help.github.com/articles/what-are-the-different-access-permissions#organization-accounts
+[forking]: https://guides.github.com/activities/forking/
+[ref-clone]: http://gitref.org/creating/#clone
+[ref-commit]: http://gitref.org/basic/#commit
+[ref-push]: http://gitref.org/remotes/#push
+[pull-request]: https://help.github.com/articles/creating-a-pull-request
