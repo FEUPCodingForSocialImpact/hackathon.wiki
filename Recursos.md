@@ -1,14 +1,14 @@
 ### Projetos  
   
-|Título  |Hardware Base  |Link  |
-|---|---|---|
-|Coleção Raspberry Pi  |Raspberry Pi  |[Ver mais](https://www.raspberrypi.org/resources/)  |
-|A VR Cycling Experience  |Arduino  |[Ver mais](https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/)   |
-|Self-driving Toy Car  |Raspberry Pi, Arduino  |[Ver mais](http://fossbytes.com/programmer-makes-self-driving-toy-car-powered-by-raspberry-pi-arduino-python/)  |
-|Raspberry Pi IV Beginners  |Raspberry Pi  |[Ver mais](https://www.youtube.com/user/RaspberryPiBeginners/playlists)  |
-|Seven Ready Made Raspberry Pi Projects  |Raspberry Pi  |[Ver mais](http://lifehacker.com/seven-ready-made-raspberry-pi-projects-you-can-install-1691368805)  |
-|Speech Synthesis on Raspberry Pi  |Raspberry Pi  |[Ver mais](https://learn.adafruit.com/speech-synthesis-on-the-raspberry-pi)  |  
-|Coding Resources |Vários |[Ver mais](http://resources.thecodingcorner.com/search/label/5%20Stars) |  
+|Título  |Hardware Base  |Link  |Dificuldade |
+|---|---|---|---|
+|Coleção Raspberry Pi  |Raspberry Pi  |[Ver mais](https://www.raspberrypi.org/resources/)  |1/10 a 10/10  |
+|A VR Cycling Experience  |Arduino  |[Ver mais](https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/)   |10/10  |
+|Self-driving Toy Car  |Raspberry Pi, Arduino  |[Ver mais](http://fossbytes.com/programmer-makes-self-driving-toy-car-powered-by-raspberry-pi-arduino-python/)  |10/10  |
+|Raspberry Pi IV Beginners  |Raspberry Pi  |[Ver mais](https://www.youtube.com/user/RaspberryPiBeginners/playlists)  |10/10  |
+|Seven Ready Made Raspberry Pi Projects  |Raspberry Pi  |[Ver mais](http://lifehacker.com/seven-ready-made-raspberry-pi-projects-you-can-install-1691368805)  |10/10  |
+|Speech Synthesis on Raspberry Pi  |Raspberry Pi  |[Ver mais](https://learn.adafruit.com/speech-synthesis-on-the-raspberry-pi)  |10/10  |
+|Coding Resources |Vários |[Ver mais](http://resources.thecodingcorner.com/search/label/5%20Stars) |10/10  |  
   
 ### Hardware  
 
