@@ -1,19 +1,19 @@
 ### Objetivos  
 
-O projeto global terá como principal objetivo a criação de uma atividade de apoio ao Ensino de Programação para jovens.  
-Como tal, deverão ter em mente o vosso público alvo (idade, conhecimentos, atenção, nível de leitura e compreensão...), o que pretendem que seja passado aos vossos alunos e um modo de os avaliar.
+O projeto terá como principal objetivo a criação de uma solução tecnológica que achem que poderá melhorar a vossa cidade.  
+Os projectos serão baseados nos computadores Raspberry Pi, os seus sensores e periféricos, e desenvolvidos utilizando várias linguagens de programação, desde o Scratch a Wolfram Language & Mathematica ou Python.
 
 ### Regras
   
-De modo a praticar a colaboração em projetos de código, poderão trabalhar com colegas do Porto ou Almada.  
-  
+Para colaborar vamos usar as mesmas ferramentas que o [Facebook](https://github.com/facebook) ou a [Apple](https://github.com/apple) usam no seu dia-a-dia.  
+    
 Todos os projetos deverão ter no ficheiro README.MD:  
 * A listagem completa de Hardware  
 * Pré-requisitos de software  
 * Autores com contactos (e-mail obrigatório)  
 * Atribuição a autores externos caso tenham sido usados como inspiração para os projetos
 
-De modo a agilizar a criação do projeto, será facultado um repositório de exemplo para ser clonado pelos formandos.
+De modo a agilizar a criação do projeto, será facultado um repositório de exemplo para ser clonado por vós.
 
 ### Instruções
 
