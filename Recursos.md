@@ -1,3 +1,7 @@
+### Vídeos  
+  
+[![Collins Lab: Binary & Hex](http://img.youtube.com/vi/jvx-NrILgpE/0.jpg)](https://www.youtube.com/watch?v=jvx-NrILgpE)  
+  
 ### Projetos  
   
 |Título  |Hardware Base  |Link  |Dificuldade |
