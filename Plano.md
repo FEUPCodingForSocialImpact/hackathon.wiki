@@ -37,3 +37,6 @@ Tarde: Conclusão do projecto e retrospectiva.
   
 No final da semana, espera-se que os participantes (1) tenham ficado entusiasmados com a facilidade de programar com o Raspberry Pi, (2) tenham percebido melhor o que é a engenharia informática e a engenharia em geral para depois autonomamente em casa, com os seus familiares e amigos, começarem a desenvolver os seus próprios projetos e a partilhá-los na sua comunidade.  
 Espera-se que as actividades sejam sustentadas por uma plataforma colaborativa e social a configurar para o efeito.  
+  
+![Do or do not there is no try](https://cdn1.lockerdome.com/uploads/cdcf6960d1f78b73fe33f730500e77a6ee243a1398f3bd559d525d9e5e927419_large)  
+  
