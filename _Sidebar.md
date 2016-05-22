@@ -11,3 +11,4 @@
 ***
 ### Projetos  
 1. [Projetos](https://github.com/coding4kids/cidadeinteligente/wiki/Projetos)   
+1. [Desafios](https://github.com/coding4kids/cidadeinteligente/wiki/Desafios)  
