@@ -13,6 +13,8 @@ Vem ajudar a identificar problemas da tua cidade, idealizando soluções para es
 Irás poder programar a tua primeira aplicação usando um Raspberry Pi, um pequeno computador (85x56mm) que pode custar entre 5 e 35 euros.
 
 Participa e vem descobrir o Mr. Robot que há em ti!
+
+[Apresentação](https://docs.google.com/presentation/d/1cT0N0iYL3ojqYYI4MEFIVRqx6XfpSC0-TjMOz0rcq-o/edit?usp=sharing)  
   
 [![Universidade Júnior Logo](https://universidadejunior.up.pt/images/ujunior-logo.png)](https://universidadejunior.up.pt)  
   
