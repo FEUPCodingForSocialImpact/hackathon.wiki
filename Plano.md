@@ -38,5 +38,67 @@ Tarde: Conclusão do projecto e retrospectiva.
 No final da semana, espera-se que os participantes (1) tenham ficado entusiasmados com a facilidade de programar com o Raspberry Pi, (2) tenham percebido melhor o que é a engenharia informática e a engenharia em geral para depois autonomamente em casa, com os seus familiares e amigos, começarem a desenvolver os seus próprios projetos e a partilhá-los na sua comunidade.  
 Espera-se que as actividades sejam sustentadas por uma plataforma colaborativa e social a configurar para o efeito.  
   
+###Plano Detalhado:
+####Dia 1  
+9:30	Welcome  
+9:45	Run-through Agenda  
+10:00	PI/Scratch/Mathematica  
+12:00	Almoço  
+13:15	Brainstorming/ Popcorn Flow  
+13:30	Problems  
+13:50	Debrief  
+14:00	Options  
+14:30	Possible Experiments  
+15:00	Commitment/Formação de equipas  
+15:20	Visão Global  
+15:50	Lanche  
+16:35	Product Backlog     
+17:15	Sprint Planning    
+17:30	Encerramento  
+  
+####Dia 2  
+9:30	Scrum Meeting  
+9:45	Sprint  
+11:45	Sprint Review  
+12:00	Almoço  
+13:15	Sprint planning  
+13:30	Sprint  
+16:45	Sprint Review  
+17:15	Retroespetiva  
+17:30	Encerramento  
+  
+####Dia 3  
+9:30	Scrum Meeting  
+9:45	Sprint  
+11:45	Sprint Review  
+12:00	Almoço  
+13:15	Sprint planning  
+13:30	Sprint  
+16:45	Sprint Review  
+17:15	Retroespetiva  
+17:30	Encerramento  
+  
+####Dia 4  
+9:30	Sprint planning  
+9:45	Live Experiment  
+11:45	Sprint Review  
+12:00	Almoço  
+13:15	Sprint planning  
+13:30	Sprint  
+16:45	Sprint Review  
+17:15	Retroespetiva  
+17:30	Encerramento  
+  
+####Dia 5  
+9:30	Sprint planning  
+9:45	Live Experiment  
+11:45	Sprint Review  
+12:00	Almoço  
+13:15	Sprint planning  
+13:30	Sprint  
+16:45	Sprint Review  
+17:15	Retroespetiva  
+17:30	Encerramento  
+  
 ![Do or do not there is no try](https://cdn1.lockerdome.com/uploads/cdcf6960d1f78b73fe33f730500e77a6ee243a1398f3bd559d525d9e5e927419_large)  
   
