@@ -17,6 +17,8 @@
 |Back Watcher  |Raspberry Pi, Sense HAT  |[Ver aqui](https://github.com/NunoFilipeSantos/finappsparty2015)  |7/10  |  
 |Chat Bot  |Raspberry Pi  |[Ver mais](http://lifehacker.com/how-i-turned-my-resume-into-a-chat-bot-1775565350)  |8/10  |  
 |Artifical Intelligence Pi  |Raspberry Pi, Sense HAT  |[Ver aqui](https://github.com/the-raspberry-pi-guy/Artificial-Intelligence-Pi)  |7/10  |  
+|Meeting Reminder  |Raspberry Pi, Sense HAT  |[Ver aqui](http://makezine.com/projects/get-a-flashing-meeting-reminder-with-a-raspberry-pi/)  |8/10  |  
+|Android TV  |Raspberry Pi  |[Ver aqui](http://geektillithertz.com/wordpress/index.php/2016/06/02/android-tv-for-raspberry-pi-3/)  |2/10  |  
 |Coleção Raspberry Pi  |Raspberry Pi  |[Ver mais](https://www.raspberrypi.org/resources/)  |1/10 a 10/10  |
 |A VR Cycling Experience  |Arduino  |[Ver mais](https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/)   |10/10  |
 |Self-driving Toy Car  |Raspberry Pi, Arduino  |[Ver mais](http://fossbytes.com/programmer-makes-self-driving-toy-car-powered-by-raspberry-pi-arduino-python/)  |10/10  |
@@ -24,7 +26,9 @@
 |Seven Ready Made Raspberry Pi Projects  |Raspberry Pi  |[Ver mais](http://lifehacker.com/seven-ready-made-raspberry-pi-projects-you-can-install-1691368805)  |10/10  |
 |Speech Synthesis on Raspberry Pi  |Raspberry Pi  |[Ver mais](https://learn.adafruit.com/speech-synthesis-on-the-raspberry-pi)  |10/10  |
 |Coding Resources |Vários |[Ver mais](http://resources.thecodingcorner.com/search/label/5%20Stars) |10/10  | 
-|Wolfram Mathematica |Raspberry Pi |[Ver mais](https://www.raspberrypi.org/learning/getting-started-with-mathematica/) |   
+|Wolfram Mathematica |Raspberry Pi |[Ver mais](https://www.raspberrypi.org/learning/getting-started-with-mathematica/) |  
+|Retro Gaming Recalbox  |Raspberry Pi  |[Ver mais](http://www.recalbox.com)  |2/10  |   
+|Setting Up Raspberry Pi  |Raspberry Pi  |[Ver aqui](http://lifehacker.com/the-always-up-to-date-guide-to-setting-up-your-raspberr-1781419054)  |1/10  |  
   
 ### Hardware  
 
