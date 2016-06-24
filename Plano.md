@@ -21,7 +21,6 @@ Espera-se que as actividades sejam sustentadas por uma plataforma colaborativa e
 14:30	Possible Experiments  
 15:00	Commitment/Formação de equipas  
 15:20	Visão Global  
-15:50	Lanche  
 16:35	Product Backlog     
 17:15	Sprint Planning    
 17:30	Encerramento  
