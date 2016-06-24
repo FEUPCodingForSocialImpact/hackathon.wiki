@@ -15,6 +15,7 @@
 |Pi Skype Monitor  |Raspberry Pi, Sense Hat  |[Ver aqui](https://www.hackster.io/corky2003/pi-skype-monitor-ddc391?ref=platform&ref_id=425_trending__beginner_&offset=67)  |  |  
 |Open Smart Hub : Home Automation  |Raspberry Pi, Sense HAT, Amazon Echo  |9/10  |  
 |Back Watcher  |Raspberry Pi, Sense HAT  |[Ver aqui](https://github.com/NunoFilipeSantos/finappsparty2015)  |7/10  |  
+|Chat Bot  |Raspberry Pi  |[Ver mais](http://lifehacker.com/how-i-turned-my-resume-into-a-chat-bot-1775565350)  |8/10  |  
 |Coleção Raspberry Pi  |Raspberry Pi  |[Ver mais](https://www.raspberrypi.org/resources/)  |1/10 a 10/10  |
 |A VR Cycling Experience  |Arduino  |[Ver mais](https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/)   |10/10  |
 |Self-driving Toy Car  |Raspberry Pi, Arduino  |[Ver mais](http://fossbytes.com/programmer-makes-self-driving-toy-car-powered-by-raspberry-pi-arduino-python/)  |10/10  |
