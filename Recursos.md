@@ -9,6 +9,7 @@
   
 |Título  |Hardware Base  |Link  |Dificuldade |
 |---|---|---|---|
+|Raspberry Pi Super Weather Station  |Raspberry Pi, Sense Hat  |[Ver aqui](http://www.instructables.com/id/Build-a-Raspberry-Pi-SUPER-Weather-Station/)  |  
 |Coleção Raspberry Pi  |Raspberry Pi  |[Ver mais](https://www.raspberrypi.org/resources/)  |1/10 a 10/10  |
 |A VR Cycling Experience  |Arduino  |[Ver mais](https://pauldyan.wordpress.com/2016/01/24/my-vr-bike/)   |10/10  |
 |Self-driving Toy Car  |Raspberry Pi, Arduino  |[Ver mais](http://fossbytes.com/programmer-makes-self-driving-toy-car-powered-by-raspberry-pi-arduino-python/)  |10/10  |
