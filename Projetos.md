@@ -1,3 +1,4 @@
+![Bender](https://media.giphy.com/media/ECRWpamBUH3J6/giphy.gif)  
 ### Objetivos  
 
 O projeto terá como principal objetivo a criação de uma solução tecnológica que achem que poderá melhorar a vossa cidade.  
