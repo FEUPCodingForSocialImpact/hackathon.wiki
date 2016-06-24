@@ -4,12 +4,7 @@
 |---|---|---|   
 |Sense HAT Software|Sense HAT  |[Ver aqui](http://pythonhosted.org/sense-hat/)  |  
 |8x8GridDraw |Sense HAT  |[Ver aqui](https://github.com/topshed/RPi_8x8GridDraw)  |  
-
-### Vídeos  
-  
-#### Collins Lab: Binary & Hex
-[![Collins Lab: Binary & Hex](http://img.youtube.com/vi/jvx-NrILgpE/0.jpg)](https://www.youtube.com/watch?v=jvx-NrILgpE)  
-  
+   
 ### Projetos  
   
 |Título  |Hardware Base  |Link  |Dificuldade |
@@ -33,3 +28,7 @@
 |Sense HAT  |25€  |[Ver mais](https://www.raspberrypi.org/products/sense-hat/)  |
 |Arduino  |35€  |[Ver mais](https://store.arduino.cc/product/GBX00066)  |
   
+### Vídeos  
+  
+#### Collins Lab: Binary & Hex
+[![Collins Lab: Binary & Hex](http://img.youtube.com/vi/jvx-NrILgpE/0.jpg)](https://www.youtube.com/watch?v=jvx-NrILgpE)  
