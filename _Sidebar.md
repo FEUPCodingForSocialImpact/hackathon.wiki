@@ -1,6 +1,7 @@
 ### Planeamento
 1. [Início](https://github.com/coding4kids/cidadeinteligente/wiki)  
 1. [Plano](https://github.com/coding4kids/cidadeinteligente/wiki/Plano)  
+1. [Desafios](https://github.com/coding4kids/cidadeinteligente/wiki/Desafios)  
    
 ***  
 ### Conteúdo
