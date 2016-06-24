@@ -35,7 +35,7 @@ De modo a agilizar a criação do projeto, será facultado um repositório de ex
 |7  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
   
 <!-- Links -->
-[repositorio]: https://github.com/Coding4Kids/dinamizacaoensinoprogramacao
+[repositorio]: https://github.com/Coding4Kids/cidadeinteligente
 [create-repo]: https://help.github.com/articles/create-a-repo
 [private-repos]: /guide/private_repos
 [add-to-team-action]: https://github.com/education/teachers_pet/#giving-others-access
