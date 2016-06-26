@@ -8,8 +8,7 @@
 ### 2. Preparar, ligar e configurar o Raspberry Pi    
   
   
-[Vídeo](https://twitter.com/Raspberry_Pi/status/719830729883009024)  
-[Primeiro Boot](https://v.cdn.vine.co/r/videos/44A9F7A2051335679064819781632_5aa4789454a.13.0.8327107672873306058.mp4?versionId=Zdjy93QFjlC.PvS8REa6BmTlU8ITuozj)  
+[Vídeo](https://twitter.com/Raspberry_Pi/status/719830729883009024)   
 ***
 ### 3. Programar o Raspberry Pi com Scratch
   
