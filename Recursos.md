@@ -1,10 +1,3 @@
-### Software  
-  
-|Título  |Hardware Base  |Link  | 
-|---|---|---|   
-|Sense HAT Software|Sense HAT  |[Ver aqui](http://pythonhosted.org/sense-hat/)  |  
-|8x8GridDraw |Sense HAT  |[Ver aqui](https://github.com/topshed/RPi_8x8GridDraw)  |  
-  
 ### Projetos  
   
 |Título  |Hardware Base  |Link  |Dificuldade |
@@ -30,6 +23,19 @@
 |Wolfram Mathematica |Raspberry Pi |[Ver mais](https://www.raspberrypi.org/learning/getting-started-with-mathematica/) |  
 |Retro Gaming Recalbox  |Raspberry Pi  |[Ver mais](http://www.recalbox.com)  |2/10  |   
 |Setting Up Raspberry Pi  |Raspberry Pi  |[Ver aqui](http://lifehacker.com/the-always-up-to-date-guide-to-setting-up-your-raspberr-1781419054)  |1/10  |  
+  
+### Tutoriais  
+  
+|Nome  |Link  |
+|---|---|  
+|Python |[Ver aqui](https://www.codecademy.com/learn/python)  |  
+  
+### Software  
+  
+|Título  |Hardware Base  |Link  | 
+|---|---|---|   
+|Sense HAT Software|Sense HAT  |[Ver aqui](http://pythonhosted.org/sense-hat/)  |  
+|8x8GridDraw |Sense HAT  |[Ver aqui](https://github.com/topshed/RPi_8x8GridDraw)  |  
   
 ### Hardware  
 
