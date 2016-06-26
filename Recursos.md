@@ -19,9 +19,8 @@
 |Raspberry Pi IV Beginners  |Raspberry Pi  |[Ver mais](https://www.youtube.com/user/RaspberryPiBeginners/playlists)  |10/10  |
 |Seven Ready Made Raspberry Pi Projects  |Raspberry Pi  |[Ver mais](http://lifehacker.com/seven-ready-made-raspberry-pi-projects-you-can-install-1691368805)  |10/10  |
 |Speech Synthesis on Raspberry Pi  |Raspberry Pi  |[Ver mais](https://learn.adafruit.com/speech-synthesis-on-the-raspberry-pi)  |10/10  |
-|Coding Resources |Vários |[Ver mais](http://resources.thecodingcorner.com/search/label/5%20Stars) |10/10  | 
-|Wolfram Mathematica |Raspberry Pi |[Ver mais](https://www.raspberrypi.org/learning/getting-started-with-mathematica/) |  
-|Retro Gaming Recalbox  |Raspberry Pi  |[Ver mais](http://www.recalbox.com)  |2/10  |   
+|Coding Resources |Vários |[Ver mais](http://resources.thecodingcorner.com/search/label/5%20Stars) |10/10  |  
+|Retro Gaming Recalbox  |Raspberry Pi  |[Ver mais](http://www.recalbox.com)  |2/10  |  
 |Setting Up Raspberry Pi  |Raspberry Pi  |[Ver aqui](http://lifehacker.com/the-always-up-to-date-guide-to-setting-up-your-raspberr-1781419054)  |1/10  |  
   
 ### Tutoriais  
@@ -29,6 +28,7 @@
 |Nome  |Link  |
 |---|---|  
 |Python |[Ver aqui](https://www.codecademy.com/learn/python)  |  
+|Wolfram Mathematica  |[Ver mais](https://www.raspberrypi.org/learning/getting-started-with-mathematica/)  |  
   
 ### Software  
   
