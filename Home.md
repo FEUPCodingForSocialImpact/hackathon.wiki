@@ -14,7 +14,7 @@ Irás poder programar a tua primeira aplicação usando um Raspberry Pi, um pequ
 
 Participa e vem descobrir o Mr. Robot que há em ti!
 
-[Apresentação](https://docs.google.com/presentation/d/1cT0N0iYL3ojqYYI4MEFIVRqx6XfpSC0-TjMOz0rcq-o/edit?usp=sharing)  
+[Apresentação](https://docs.google.com/presentation/d/1FeFQpkoQnoMlkq4mUXf0ACnE5RdYTsnrwaR7k9SvRgw/edit?usp=sharing)  
   
 [![Universidade Júnior Logo](https://universidadejunior.up.pt/images/ujunior-logo.png)](https://universidadejunior.up.pt)  
   
