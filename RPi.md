@@ -3,7 +3,10 @@
   
 [![Família RPi](https://pbs.twimg.com/media/CcI8czlUUAAjDBL.jpg:large)](https://twitter.com/Raspberry_Pi/status/703190963305345025)  
   
-[O que é o Raspberry Pi](https://youtu.be/uXUjwk2-qx4)  
+[O que é o Raspberry Pi](https://youtu.be/uXUjwk2-qx4)
+
+[![O que é o Raspberry Pi](http://img.youtube.com/vi/uXUjwk2-qx4/0.jpg)](https://youtu.be/uXUjwk2-qx4) 
+
 ***
 ### 2. Preparar, ligar e configurar o Raspberry Pi    
   
