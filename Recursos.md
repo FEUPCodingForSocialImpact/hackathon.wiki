@@ -1,6 +1,6 @@
 ### Projetos  
   
-|Título  |Hardware Base  |Link  |Dificuldade |
+|Nome  |Hardware Base  |Link  |Dificuldade |
 |---|---|---|---|
 |Raspberry Pi Super Weather Station  |Raspberry Pi, Sense Hat  |[Ver aqui](http://www.instructables.com/id/Build-a-Raspberry-Pi-SUPER-Weather-Station/)  |4/10  |  
 |Mini Weather Station  |Raspberry Pi, Sense Hat  |[Ver aqui](https://www.hackster.io/idreams/make-a-mini-weather-station-with-a-raspberry-pi-2-and-sense-447866?ref=part&ref_id=13643&offset=1)  |4/10  |  
@@ -32,7 +32,7 @@
   
 ### Software  
   
-|Título  |Hardware Base  |Link  | 
+|Nome  |Hardware Base  |Link  | 
 |---|---|---|   
 |Sense HAT Software|Sense HAT  |[Ver aqui](http://pythonhosted.org/sense-hat/)  |  
 |8x8GridDraw |Sense HAT  |[Ver aqui](https://github.com/topshed/RPi_8x8GridDraw)  |  
