@@ -26,16 +26,6 @@ De modo a agilizar a criação do projeto, será facultado um repositório de ex
 1. Façam [**push**][ref-push] para sincronizar as alterações no GitHub.
 1. Criem um [**pull request**][pull-request] no repositório original para entregar o trabalho.
   
-|# |Nome do Projeto  |Elementos  |Repositório  |  
-|---|---|---|---|---|  
-|1  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
-|2  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
-|3  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
-|4  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
-|5  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
-|6  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
-|7  |Nome1  |[aluno1](mailto:aluno1@gmail.com),[aluno2](mailto:aluno2@gmail.com)  |[Repositório](http://github.com)  |  
-  
 <!-- Links -->
 [repositorio]: https://github.com/Coding4Kids/cidadeinteligente
 [create-repo]: https://help.github.com/articles/create-a-repo
