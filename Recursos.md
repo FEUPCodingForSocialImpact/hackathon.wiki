@@ -36,7 +36,7 @@
 |---|---|---|   
 |Sense HAT Software|Sense HAT  |[Ver aqui](http://pythonhosted.org/sense-hat/)  |  
 |8x8GridDraw |Sense HAT  |[Ver aqui](https://github.com/topshed/RPi_8x8GridDraw)  | 
-|OK Google Commands  |[Ver aqui](http://ok-google.io)  |   
+|OK Google Commands  |Vários  |[Ver aqui](http://ok-google.io)  |   
   
 ### Hardware  
 
