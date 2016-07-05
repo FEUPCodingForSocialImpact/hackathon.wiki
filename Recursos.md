@@ -5,6 +5,8 @@
 |Code Academy Python Glossary  |[Ver aqui](https://www.codecademy.com/articles/glossary-python)  | 
 |Python 2 Documentation  |[Ver aqui](https://docs.python.org/2/)  |  
 |Python 3 Documentation  |[Ver aqui](https://docs.python.org/3/)  |  
+|Python CSV  |[Ver aqui](https://pythonprogramming.net/reading-csv-files-python-3/)  |  
+|Python Threads  |[Ver aqui](http://www.tutorialspoint.com/python/python_multithreading.htm)  |  
   
 ### Tutoriais  
   
