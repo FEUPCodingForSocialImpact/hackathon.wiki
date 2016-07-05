@@ -1,3 +1,18 @@
+### Consulta  
+
+|Nome  |Link  |
+|---|---|
+|Python Glossary  |[Ver aqui](https://www.codecademy.com/articles/glossary-python)  |  
+  
+### Tutoriais  
+  
+|Nome  |Link  |
+|---|---|  
+|Python |[Ver aqui](https://www.codecademy.com/learn/python)  |  
+|Google's Python Class  |[Ver aqui](https://developers.google.com/edu/python/)  |  
+|TutorialsPoint Python  |[Ver aqui](http://www.tutorialspoint.com/python/)  |  
+|Wolfram Mathematica  |[Ver mais](https://www.raspberrypi.org/learning/getting-started-with-mathematica/)  |  
+  
 ### Projetos  
   
 |Nome  |Hardware Base  |Link  |Dificuldade |
@@ -22,13 +37,6 @@
 |Coding Resources |Vários |[Ver mais](http://resources.thecodingcorner.com/search/label/5%20Stars) |10/10  |  
 |Retro Gaming Recalbox  |Raspberry Pi  |[Ver mais](http://www.recalbox.com)  |2/10  |  
 |Setting Up Raspberry Pi  |Raspberry Pi  |[Ver aqui](http://lifehacker.com/the-always-up-to-date-guide-to-setting-up-your-raspberr-1781419054)  |1/10  |  
-  
-### Tutoriais  
-  
-|Nome  |Link  |
-|---|---|  
-|Python |[Ver aqui](https://www.codecademy.com/learn/python)  |  
-|Wolfram Mathematica  |[Ver mais](https://www.raspberrypi.org/learning/getting-started-with-mathematica/)  |  
   
 ### Software  
   
