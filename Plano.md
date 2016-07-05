@@ -10,12 +10,12 @@ Espera-se que as actividades sejam sustentadas por uma plataforma colaborativa e
   
 ###Plano Detalhado:
 ####Dia 1  
-9:30	Welcome  
-9:45	Run-through Agenda  
-10:00	PI/Scratch/Mathematica  
+9:30    Welcome  
+9:45    Run-through Agenda  
+10:00   Brainstorming  
+11:00	PI/Python/Mathematica  
 12:00	Almoço  
-13:15	Brainstorming/ Popcorn Flow  
-13:30	Problems  
+13:15	Problems  
 13:50	Debrief  
 14:00	Options  
 14:30	Possible Experiments  
