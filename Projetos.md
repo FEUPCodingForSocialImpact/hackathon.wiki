@@ -3,9 +3,7 @@
 
 O projeto terá como principal objetivo a criação de uma solução tecnológica que achem que poderá melhorar a vossa cidade.  
 Os projectos serão baseados nos computadores Raspberry Pi, os seus sensores e periféricos, e desenvolvidos utilizando várias linguagens de programação, desde o Scratch a Wolfram Language & Mathematica ou Python.
-  
-![Logic](https://media.giphy.com/media/yjI5G3pE3NH3O/giphy.gif)  
-  
+    
 ### Regras
   
 [![What is GitHub](http://img.youtube.com/vi/uUuTYDg9XoI/0.jpg)](https://www.youtube.com/watch?v=uUuTYDg9XoI)  
