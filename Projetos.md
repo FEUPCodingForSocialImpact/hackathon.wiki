@@ -8,6 +8,8 @@ Os projectos serão baseados nos computadores Raspberry Pi, os seus sensores e p
   
 ### Regras
   
+[![What is GitHub](http://img.youtube.com/vi/uUuTYDg9XoI/0.jpg)](https://www.youtube.com/watch?v=uUuTYDg9XoI)  
+
 Para colaborar vamos usar as mesmas ferramentas que o [Facebook](https://github.com/facebook) ou a [Apple](https://github.com/apple) usam no seu dia-a-dia.  
     
 Todos os projetos deverão ter no ficheiro README.MD:  
