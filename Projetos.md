@@ -10,7 +10,7 @@ Os projectos serão baseados nos computadores Raspberry Pi, os seus sensores e p
 
 Para colaborar vamos usar as mesmas ferramentas que o [Facebook](https://github.com/facebook) ou a [Apple](https://github.com/apple) usam no seu dia-a-dia.  
     
-Todos os projetos deverão ter no ficheiro README.MD:  
+Todos os projetos deverão ter no ficheiro [***README.MD***][README]:  
 * A listagem completa de Hardware  
 * Pré-requisitos de software  
 * Autores com contactos (e-mail obrigatório)  
@@ -27,6 +27,7 @@ De modo a agilizar a criação do projeto, será facultado um repositório de ex
 1. Criem um [**pull request**][pull-request] no repositório original para entregar o trabalho.
   
 <!-- Links -->
+[README]: https://github.com/Coding4Kids/cidadeinteligente/blob/master/Projetos/CopiaEstaPasta/README.md  
 [repositorio]: https://github.com/Coding4Kids/cidadeinteligente
 [create-repo]: https://help.github.com/articles/create-a-repo
 [private-repos]: /guide/private_repos
