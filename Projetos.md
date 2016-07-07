@@ -19,7 +19,9 @@ Todos os projetos deverão ter no ficheiro [***README.MD***][README]:
 De modo a agilizar a criação do projeto, será facultado um repositório de exemplo para ser clonado por vós.
 
 ### Instruções
-
+  
+[![What is GitHub](http://img.youtube.com/vi/dYBjVTMUQY0/0.jpg)](https://www.youtube.com/watch?v=dYBjVTMUQY0)  
+  
 1. Inicialmente façam um [**fork**][forking] do [repositório][repositorio].
 1. Criem um [**clone**][ref-clone] do repositório no vosso RPi.
 1. Alterem os ficheiros e façam [**commit**][ref-commit] para guardar as vossas soluções localmente.
