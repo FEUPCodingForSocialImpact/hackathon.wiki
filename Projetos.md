@@ -20,7 +20,7 @@ De modo a agilizar a criação do projeto, será facultado um repositório de ex
 
 ### Instruções
   
-[![What is GitHub](http://img.youtube.com/vi/dYBjVTMUQY0/0.jpg)](https://www.youtube.com/watch?v=dYBjVTMUQY0)  
+[![Pair Programming](http://img.youtube.com/vi/dYBjVTMUQY0/0.jpg)](https://www.youtube.com/watch?v=dYBjVTMUQY0)  
   
 1. Inicialmente façam um [**fork**][forking] do [repositório][repositorio].
 1. Criem um [**clone**][ref-clone] do repositório no vosso RPi.
