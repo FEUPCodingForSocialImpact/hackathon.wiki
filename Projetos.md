@@ -6,8 +6,8 @@ Os projectos serão baseados nos computadores Raspberry Pi, os seus sensores e p
     
 ### Regras
   
-[![What is GitHub](http://img.youtube.com/vi/uUuTYDg9XoI/0.jpg)](https://www.youtube.com/watch?v=uUuTYDg9XoI)  
-
+[![Pair Programming](http://img.youtube.com/vi/dYBjVTMUQY0/0.jpg)](https://www.youtube.com/watch?v=dYBjVTMUQY0)  
+  
 Para colaborar vamos usar as mesmas ferramentas que o [Facebook](https://github.com/facebook) ou a [Apple](https://github.com/apple) usam no seu dia-a-dia.  
     
 Todos os projetos deverão ter no ficheiro [***README.MD***][README]:  
@@ -18,9 +18,9 @@ Todos os projetos deverão ter no ficheiro [***README.MD***][README]:
 
 De modo a agilizar a criação do projeto, será facultado um repositório de exemplo para ser clonado por vós.
 
-### Instruções
-  
-[![Pair Programming](http://img.youtube.com/vi/dYBjVTMUQY0/0.jpg)](https://www.youtube.com/watch?v=dYBjVTMUQY0)  
+### Instruções  
+
+[![What is GitHub](http://img.youtube.com/vi/uUuTYDg9XoI/0.jpg)](https://www.youtube.com/watch?v=uUuTYDg9XoI)  
   
 1. Inicialmente façam um [**fork**][forking] do [repositório][repositorio].
 1. Criem um [**clone**][ref-clone] do repositório no vosso RPi.
