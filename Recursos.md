@@ -16,6 +16,7 @@
 |Code Academy Python |[Ver aqui](https://www.codecademy.com/learn/python)  |  
 |Google's Python Class  |[Ver aqui](https://developers.google.com/edu/python/)  |  
 |TutorialsPoint Python  |[Ver aqui](http://www.tutorialspoint.com/python/)  |  
+|Codemoji Cifras  |[Ver aqui](https://codemoji.org/#/welcome)  |  
 |Wolfram Mathematica  |[Ver mais](https://www.raspberrypi.org/learning/getting-started-with-mathematica/)  |  
   
 ### Projetos  
