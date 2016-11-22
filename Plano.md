@@ -51,7 +51,8 @@ Espera-se que as actividades sejam sustentadas por uma plataforma colaborativa e
 9:30	Sprint planning  
 9:45	Live Experiment  
 11:45	Sprint Review  
-12:00	Almoço  
+11:50   Demo Intermédia
+12:30	Almoço  
 13:15	Sprint planning  
 13:30	Sprint  
 16:45	Sprint Review  
@@ -66,6 +67,7 @@ Espera-se que as actividades sejam sustentadas por uma plataforma colaborativa e
 13:15	Sprint planning  
 13:30	Sprint  
 16:45	Sprint Review  
+17:50   Demo Final
 17:15	Retroespetiva  
 17:30	Encerramento  
   
