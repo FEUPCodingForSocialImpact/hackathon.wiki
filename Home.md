@@ -1,5 +1,5 @@
-### Bem-vindo ao Hackathon Cidade + Inteligente.
-  
+### Bem-vindo ao Hackathon
+
 [![Gates: More kids should learn to program](http://img.youtube.com/vi/EwxSPm9rNSQ/0.jpg)](https://www.youtube.com/watch?v=EwxSPm9rNSQ)
   
   
