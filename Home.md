@@ -3,8 +3,7 @@
 [![Gates: More kids should learn to program](http://img.youtube.com/vi/EwxSPm9rNSQ/0.jpg)](https://www.youtube.com/watch?v=EwxSPm9rNSQ)
   
   
-> "We don't have programming enough on the curriculum, but I certainly wouldn't put it like Math or Literacy (...)  
-There is lot of innovative stuff that make it more interesting." - Bill Gates *in [Gates: More kids should learn to program](https://www.youtube.com/watch?v=EwxSPm9rNSQ)*  
+> "Acho que mais crianças devem aprender a programar. Eu não diria que devemos impor isso a todos. O fato de entender como funciona um computador dá-lhe um sentido real do que ele pode fazer, o que ele não pode fazer. ... Não temos programação suficiente no currículo. Mas eu certamente não coloca-lo-ía como matemática ou literacia, mas há muito material inovador que torna-o mais interessante." - Bill Gates *in [Gates: More kids should learn to program](https://www.youtube.com/watch?v=EwxSPm9rNSQ)*  
   
 Queres ajudar a melhorar a tua cidade, programando aplicações para um pequeno computador de bolso?
 
