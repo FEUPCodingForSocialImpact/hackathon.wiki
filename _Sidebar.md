@@ -1,15 +1,16 @@
 ### Planeamento
-1. [Início](https://github.com/coding4kids/cidadeinteligente/wiki)  
-1. [Plano](https://github.com/coding4kids/cidadeinteligente/wiki/Plano)  
+1. [Início](https://github.com/coding4kids/hackathon/wiki)  
+1. [Plano](https://github.com/coding4kids/hackathon/wiki/Plano)  
+1. [Objetivos](https://github.com/coding4kids/hackathon/wiki/Objetivos)
    
 ***  
 ### Conteúdo
-1. [Introdução ao Raspberry Pi](https://github.com/coding4kids/cidadeinteligente/wiki/RPi)  
-1. [Introdução aos Projetos](https://github.com/coding4kids/cidadeinteligente/wiki/IntroProjetos)  
-1. [Recursos](https://github.com/coding4kids/cidadeinteligente/wiki/Recursos)   
+1. [Introdução ao Raspberry Pi](https://github.com/coding4kids/hackathon/wiki/RPi)  
+1. [Introdução aos Projetos](https://github.com/coding4kids/hackathon/wiki/IntroProjetos)  
+1. [Recursos](https://github.com/coding4kids/hackathon/wiki/Recursos)   
    
 ***
 ### Projetos  
-1. [Orientações para os Projetos](https://github.com/coding4kids/cidadeinteligente/wiki/Projetos)   
-1. [Desafios](https://github.com/coding4kids/cidadeinteligente/wiki/Desafios)  
-1. [Projetos dos Alunos](https://github.com/Coding4Kids/cidadeinteligente/tree/master/Projetos)
+1. [Orientações para os Projetos](https://github.com/coding4kids/hackathon/wiki/Projetos)   
+1. [Desafios](https://github.com/coding4kids/hackathon/wiki/Desafios)  
+1. [Projetos dos Alunos](https://github.com/Coding4Kids/hackathon/tree/master/Projetos)
