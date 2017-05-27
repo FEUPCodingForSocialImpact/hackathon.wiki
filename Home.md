@@ -14,7 +14,7 @@ Irás poder programar a tua primeira aplicação usando um Raspberry Pi, um pequ
 
 Participa e vem descobrir o Mr. Robot que há em ti!
 
-[Apresentação](https://docs.google.com/presentation/d/1FeFQpkoQnoMlkq4mUXf0ACnE5RdYTsnrwaR7k9SvRgw/edit?usp=sharing)  
+[Apresentação](https://drive.google.com/open?id=1r92K7O8E3c-U2-XjVPq3FnxLLQDV-wP9s04D_Uti0K8)  
   
 [![Universidade Júnior Logo](https://universidadejunior.up.pt/images/ujunior-logo.png)](https://universidadejunior.up.pt/atividades.php?a=hackathon-cidade-inteligente)  
   
